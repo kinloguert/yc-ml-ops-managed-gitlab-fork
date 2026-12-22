@@ -27,7 +27,7 @@ locals {
   security_group_name   = "gitlab-sg"            # Name of the security group
   sa_name               = "gitlab-sa"            # Name of the service account
   vm_name               = "vm-mlops"             # Compute Cloud Virtual machine name
-  vm_image_id           = "fd8c84dpe0epitdiqakt" # DSVM boot disk image ID
+  vm_image_id           = "fd877ecp8lspqr9a5otj" # Ubuntu 24.04 LTS OSLogin boot disk image ID
 }
 
 # Network infrastructure for the Managed Service for Gitlab instance
