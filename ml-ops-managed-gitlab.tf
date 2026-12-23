@@ -177,7 +177,7 @@ resource "yandex_gitlab_instance" "my_gitlab_instance" {
   backup_retain_period_days = 10
 }
 
-resource "yandex_compute_instance" "vm-dsvm" {
+resource "yandex_compute_instance" "vm-ubuntu" {
   name         = local.vm_name
   platform_id  = "standard-v3" # Intel ice Lake
   zone         = "ru-central1-a"
